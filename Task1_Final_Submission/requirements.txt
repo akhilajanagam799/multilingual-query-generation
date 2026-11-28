@@ -1,0 +1,9 @@
+torch
+transformers>=4.51,<5
+accelerate
+sentence-transformers
+sentencepiece
+sacremoses
+indictranstoolkit
+numpy
+pytest

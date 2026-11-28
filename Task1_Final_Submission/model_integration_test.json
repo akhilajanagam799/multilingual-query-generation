@@ -1,0 +1,64 @@
+{
+  "input_query": "When was ISRO established?",
+  "detected_language": "english",
+  "normalized_query": "When was ISRO established?",
+  "intent": "date_or_time",
+  "entities": [
+    "ISRO"
+  ],
+  "hindi_query": "ISRO की स्थापना कब हुई थी?",
+  "english_translation": "When was ISRO established?",
+  "transliteration_trace": [],
+  "ranked_queries": [
+    {
+      "language": "en",
+      "query": "When was ISRO established?",
+      "similarity": 1.0,
+      "rank": 1
+    },
+    {
+      "language": "en",
+      "query": "When was ISRO founded?",
+      "similarity": 0.9854,
+      "rank": 2
+    },
+    {
+      "language": "hi",
+      "query": "ISRO की स्थापना कब हुई थी?",
+      "similarity": 0.9829,
+      "rank": 3
+    }
+  ],
+  "mode": "models",
+  "executed_models": [
+    "Roman-Hindi dictionary fallback",
+    "IndicTrans2",
+    "Qwen3-1.7B",
+    "multilingual-MiniLM"
+  ],
+  "limitations": "Heuristic intent/entity filters and embedding similarity do not guarantee equivalence; human review and retrieval evaluation remain necessary.",
+  "language": "english",
+  "key_terms": [
+    "ISRO"
+  ],
+  "search_queries": [
+    {
+      "language": "en",
+      "query": "When was ISRO established?",
+      "similarity": 1.0,
+      "rank": 1
+    },
+    {
+      "language": "en",
+      "query": "When was ISRO founded?",
+      "similarity": 0.9854,
+      "rank": 2
+    },
+    {
+      "language": "hi",
+      "query": "ISRO की स्थापना कब हुई थी?",
+      "similarity": 0.9829,
+      "rank": 3
+    }
+  ]
+}

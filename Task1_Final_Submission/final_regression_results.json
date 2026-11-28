@@ -1,0 +1,409 @@
+{
+  "english": {
+    "input": "When was ISRO established?",
+    "checks": {
+      "language_detection": true,
+      "bilingual_coverage": true,
+      "no_exact_duplicates": true,
+      "no_launch_drift_for_ISRO": true
+    },
+    "result": {
+      "input_query": "When was ISRO established?",
+      "detected_language": "english",
+      "normalized_query": "When was ISRO established?",
+      "intent": "date_or_time",
+      "entities": [
+        "ISRO"
+      ],
+      "hindi_query": "ISRO की स्थापना कब हुई थी?",
+      "english_translation": "When was ISRO established?",
+      "transliteration_trace": [],
+      "ranked_queries": [
+        {
+          "language": "en",
+          "query": "When was ISRO established?",
+          "similarity": 1.0,
+          "rank": 1
+        },
+        {
+          "language": "en",
+          "query": "When was ISRO founded?",
+          "similarity": 0.9854,
+          "rank": 2
+        },
+        {
+          "language": "hi",
+          "query": "ISRO की स्थापना कब हुई थी?",
+          "similarity": 0.9829,
+          "rank": 3
+        }
+      ],
+      "mode": "models",
+      "executed_models": [
+        "Roman-Hindi dictionary fallback",
+        "IndicTrans2",
+        "Qwen3-1.7B",
+        "multilingual-MiniLM"
+      ],
+      "limitations": "Heuristic intent/entity filters and embedding similarity do not guarantee equivalence; human review and retrieval evaluation remain necessary.",
+      "language": "english",
+      "key_terms": [
+        "ISRO"
+      ],
+      "search_queries": [
+        {
+          "language": "en",
+          "query": "When was ISRO established?",
+          "similarity": 1.0,
+          "rank": 1
+        },
+        {
+          "language": "en",
+          "query": "When was ISRO founded?",
+          "similarity": 0.9854,
+          "rank": 2
+        },
+        {
+          "language": "hi",
+          "query": "ISRO की स्थापना कब हुई थी?",
+          "similarity": 0.9829,
+          "rank": 3
+        }
+      ]
+    }
+  },
+  "hindi": {
+    "input": "भारत में पानी की कमी क्यों होती है?",
+    "checks": {
+      "language_detection": true,
+      "bilingual_coverage": true,
+      "no_exact_duplicates": true,
+      "no_launch_drift_for_ISRO": true
+    },
+    "result": {
+      "input_query": "भारत में पानी की कमी क्यों होती है?",
+      "detected_language": "hindi_devanagari",
+      "normalized_query": "भारत में पानी की कमी क्यों होती है?",
+      "intent": "explanation",
+      "entities": [],
+      "hindi_query": "भारत में पानी की कमी क्यों होती है?",
+      "english_translation": "Why does India have a water shortage?",
+      "transliteration_trace": [],
+      "ranked_queries": [
+        {
+          "language": "en",
+          "query": "Why does India have a water shortage?",
+          "similarity": 1.0,
+          "rank": 1
+        },
+        {
+          "language": "en",
+          "query": "why does india have water shortage",
+          "similarity": 0.9893,
+          "rank": 2
+        },
+        {
+          "language": "hi",
+          "query": "भारत में पानी की कमी क्यों होती है?",
+          "similarity": 0.9572,
+          "rank": 3
+        },
+        {
+          "language": "en",
+          "query": "what causes water shortage in india",
+          "similarity": 0.9513,
+          "rank": 4
+        },
+        {
+          "language": "en",
+          "query": "why is there water scarcity in india",
+          "similarity": 0.8786,
+          "rank": 5
+        },
+        {
+          "language": "en",
+          "query": "why does india face water crisis",
+          "similarity": 0.7939,
+          "rank": 6
+        }
+      ],
+      "mode": "models",
+      "executed_models": [
+        "Roman-Hindi dictionary fallback",
+        "IndicTrans2",
+        "Qwen3-1.7B",
+        "multilingual-MiniLM"
+      ],
+      "limitations": "Heuristic intent/entity filters and embedding similarity do not guarantee equivalence; human review and retrieval evaluation remain necessary.",
+      "language": "hindi_devanagari",
+      "key_terms": [],
+      "search_queries": [
+        {
+          "language": "en",
+          "query": "Why does India have a water shortage?",
+          "similarity": 1.0,
+          "rank": 1
+        },
+        {
+          "language": "en",
+          "query": "why does india have water shortage",
+          "similarity": 0.9893,
+          "rank": 2
+        },
+        {
+          "language": "hi",
+          "query": "भारत में पानी की कमी क्यों होती है?",
+          "similarity": 0.9572,
+          "rank": 3
+        },
+        {
+          "language": "en",
+          "query": "what causes water shortage in india",
+          "similarity": 0.9513,
+          "rank": 4
+        },
+        {
+          "language": "en",
+          "query": "why is there water scarcity in india",
+          "similarity": 0.8786,
+          "rank": 5
+        },
+        {
+          "language": "en",
+          "query": "why does india face water crisis",
+          "similarity": 0.7939,
+          "rank": 6
+        }
+      ]
+    }
+  },
+  "roman_hindi": {
+    "input": "ISRO ki sthapna kab hui?",
+    "checks": {
+      "language_detection": true,
+      "bilingual_coverage": true,
+      "no_exact_duplicates": true,
+      "no_launch_drift_for_ISRO": true
+    },
+    "result": {
+      "input_query": "ISRO ki sthapna kab hui?",
+      "detected_language": "roman_hindi",
+      "normalized_query": "ISRO की स्थापना कब हुई?",
+      "intent": "date_or_time",
+      "entities": [
+        "ISRO"
+      ],
+      "hindi_query": "ISRO की स्थापना कब हुई?",
+      "english_translation": "When was ISRO established?",
+      "transliteration_trace": [
+        {
+          "token": "ki",
+          "result": "की",
+          "method": "dictionary"
+        },
+        {
+          "token": "sthapna",
+          "result": "स्थापना",
+          "method": "dictionary"
+        },
+        {
+          "token": "kab",
+          "result": "कब",
+          "method": "dictionary"
+        },
+        {
+          "token": "hui",
+          "result": "हुई",
+          "method": "dictionary"
+        }
+      ],
+      "ranked_queries": [
+        {
+          "language": "en",
+          "query": "When was ISRO established?",
+          "similarity": 1.0,
+          "rank": 1
+        },
+        {
+          "language": "hi",
+          "query": "ISRO की स्थापना कब हुई?",
+          "similarity": 0.9823,
+          "rank": 2
+        },
+        {
+          "language": "en",
+          "query": "when was isro founded?",
+          "similarity": 0.9647,
+          "rank": 3
+        },
+        {
+          "language": "en",
+          "query": "when did isro come into being?",
+          "similarity": 0.844,
+          "rank": 4
+        }
+      ],
+      "mode": "models",
+      "executed_models": [
+        "Roman-Hindi dictionary fallback",
+        "IndicTrans2",
+        "Qwen3-1.7B",
+        "multilingual-MiniLM"
+      ],
+      "limitations": "Heuristic intent/entity filters and embedding similarity do not guarantee equivalence; human review and retrieval evaluation remain necessary.",
+      "language": "roman_hindi",
+      "key_terms": [
+        "ISRO"
+      ],
+      "search_queries": [
+        {
+          "language": "en",
+          "query": "When was ISRO established?",
+          "similarity": 1.0,
+          "rank": 1
+        },
+        {
+          "language": "hi",
+          "query": "ISRO की स्थापना कब हुई?",
+          "similarity": 0.9823,
+          "rank": 2
+        },
+        {
+          "language": "en",
+          "query": "when was isro founded?",
+          "similarity": 0.9647,
+          "rank": 3
+        },
+        {
+          "language": "en",
+          "query": "when did isro come into being?",
+          "similarity": 0.844,
+          "rank": 4
+        }
+      ]
+    }
+  },
+  "mixed": {
+    "input": "Green Revolution ka Indian farmers par kya impact hua?",
+    "checks": {
+      "language_detection": true,
+      "bilingual_coverage": true,
+      "no_exact_duplicates": true,
+      "no_launch_drift_for_ISRO": true
+    },
+    "result": {
+      "input_query": "Green Revolution ka Indian farmers par kya impact hua?",
+      "detected_language": "mixed",
+      "normalized_query": "हरित क्रांति का भारतीय किसानों पर क्या प्रभाव पड़ा?",
+      "intent": "impact_or_effect",
+      "entities": [
+        "Green Revolution"
+      ],
+      "hindi_query": "हरित क्रांति का भारतीय किसानों पर क्या प्रभाव पड़ा?",
+      "english_translation": "Green Revolution had what impact on Indian farmers?",
+      "transliteration_trace": [
+        {
+          "token": "Green",
+          "result": "Green",
+          "method": "unchanged"
+        },
+        {
+          "token": "ka",
+          "result": "का",
+          "method": "dictionary"
+        },
+        {
+          "token": "par",
+          "result": "पर",
+          "method": "dictionary"
+        },
+        {
+          "token": "kya",
+          "result": "क्या",
+          "method": "dictionary"
+        },
+        {
+          "token": "hua",
+          "result": "हुआ",
+          "method": "dictionary"
+        }
+      ],
+      "ranked_queries": [
+        {
+          "language": "en",
+          "query": "Green Revolution had what impact on Indian farmers?",
+          "similarity": 1.0,
+          "rank": 1
+        },
+        {
+          "language": "hi",
+          "query": "हरित क्रांति का भारतीय किसानों पर क्या प्रभाव पड़ा?",
+          "similarity": 0.9861,
+          "rank": 2
+        },
+        {
+          "language": "hi",
+          "query": "हरित क्रांति के दौरान भारतीय किसानों के जीवन में कैसा प्रभाव रहा?",
+          "similarity": 0.9693,
+          "rank": 3
+        },
+        {
+          "language": "hi",
+          "query": "हरित क्रांति के बाद भारतीय किसानों के जीवन में कैसा परिवर्तन आया?",
+          "similarity": 0.942,
+          "rank": 4
+        },
+        {
+          "language": "hi",
+          "query": "हरित क्रांति के बाद भारतीय किसानों के जीवन में कैसा बदलाव आया?",
+          "similarity": 0.9423,
+          "rank": 5
+        }
+      ],
+      "mode": "models",
+      "executed_models": [
+        "Roman-Hindi dictionary fallback",
+        "IndicTrans2",
+        "Qwen3-1.7B",
+        "multilingual-MiniLM"
+      ],
+      "limitations": "Heuristic intent/entity filters and embedding similarity do not guarantee equivalence; human review and retrieval evaluation remain necessary.",
+      "language": "mixed",
+      "key_terms": [
+        "Green Revolution"
+      ],
+      "search_queries": [
+        {
+          "language": "en",
+          "query": "Green Revolution had what impact on Indian farmers?",
+          "similarity": 1.0,
+          "rank": 1
+        },
+        {
+          "language": "hi",
+          "query": "हरित क्रांति का भारतीय किसानों पर क्या प्रभाव पड़ा?",
+          "similarity": 0.9861,
+          "rank": 2
+        },
+        {
+          "language": "hi",
+          "query": "हरित क्रांति के दौरान भारतीय किसानों के जीवन में कैसा प्रभाव रहा?",
+          "similarity": 0.9693,
+          "rank": 3
+        },
+        {
+          "language": "hi",
+          "query": "हरित क्रांति के बाद भारतीय किसानों के जीवन में कैसा परिवर्तन आया?",
+          "similarity": 0.942,
+          "rank": 4
+        },
+        {
+          "language": "hi",
+          "query": "हरित क्रांति के बाद भारतीय किसानों के जीवन में कैसा बदलाव आया?",
+          "similarity": 0.9423,
+          "rank": 5
+        }
+      ]
+    }
+  }
+}
